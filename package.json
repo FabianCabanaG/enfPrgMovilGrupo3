@@ -1,5 +1,5 @@
 {
-  "name": "MediaTagger",
+  "name": "laPiragua",
   "version": "0.0.1",
   "author": "Ionic Framework",
   "homepage": "https://ionicframework.com/",
@@ -21,19 +21,17 @@
     "@angular/platform-browser": "^20.0.0",
     "@angular/platform-browser-dynamic": "^20.0.0",
     "@angular/router": "^20.0.0",
-    "@capacitor-community/media": "^8.0.1",
+    "@capacitor-community/sqlite": "^7.0.2",
+    "@capacitor/android": "7.4.4",
     "@capacitor/app": "7.1.0",
-    "@capacitor/camera": "^7.0.2",
     "@capacitor/core": "7.4.4",
-    "@capacitor/device": "^7.0.2",
-    "@capacitor/filesystem": "^7.1.4",
     "@capacitor/haptics": "7.0.2",
     "@capacitor/keyboard": "7.0.3",
-    "@capacitor/preferences": "^7.0.2",
     "@capacitor/status-bar": "7.0.3",
     "@ionic/angular": "^8.0.0",
-    "@ionic/storage-angular": "^4.0.0",
+    "bcryptjs": "^3.0.3",
     "ionicons": "^7.0.0",
+    "jeep-sqlite": "^2.8.0",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
     "zone.js": "~0.15.0"
@@ -64,7 +62,7 @@
     "karma-coverage": "~2.2.0",
     "karma-jasmine": "~5.1.0",
     "karma-jasmine-html-reporter": "~2.1.0",
-    "typescript": "~5.8.0"
+    "typescript": "~5.9.0"
   },
   "description": "An Ionic project"
 }
